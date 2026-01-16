@@ -1,9 +1,8 @@
-
 import React, { useState, useEffect, useRef } from 'react';
-import { generateRomanticMessage } from './services/geminiService';
-import MapDisplay from './components/MapDisplay';
-import CameraDisplay from './components/CameraDisplay';
-import { LocationData } from './types';
+import { generateRomanticMessage } from './services/geminiService.ts';
+import MapDisplay from './components/MapDisplay.tsx';
+import CameraDisplay from './components/CameraDisplay.tsx';
+import { LocationData } from './types.ts';
 
 const App: React.FC = () => {
   const [currentLocation, setCurrentLocation] = useState<LocationData | null>(null);
