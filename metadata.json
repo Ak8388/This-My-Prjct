@@ -1,0 +1,8 @@
+{
+  "name": "EternalBond - Romantic Shared Journey",
+  "description": "A beautiful, romantic application designed for couples to stay connected, share their locations transparently, and exchange AI-generated love notes.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
